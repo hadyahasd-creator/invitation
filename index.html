@@ -121,5 +121,13 @@ function tick(){
 }
 tick();setInterval(tick,1000);
 </script>
-</body>
+<style>
+.card .event-pair{display:grid!important;grid-template-columns:repeat(3,minmax(0,1fr))!important;gap:clamp(8px,3vw,18px)!important;width:100%!important;max-width:390px!important;margin:65px auto 48px!important;align-items:start!important;direction:ltr}
+.card .event-pair>div{display:grid!important;grid-template-rows:34px 23px 20px!important;row-gap:10px!important;min-width:0!important;width:100%!important;justify-items:center!important;align-items:center!important}
+.card .event-pair>div .event-icon,.card .event-pair>div svg{grid-row:1!important;width:32px!important;height:32px!important;object-fit:contain!important;margin:0!important;display:block!important}
+.card .event-pair>div .event-label{grid-row:2!important;display:block!important;width:auto!important;height:auto!important;max-width:90%!important;max-height:15px!important;object-fit:contain!important;margin:0!important}
+.card .event-pair>div:first-child .event-label{max-width:100%!important;max-height:18px!important}
+.card .event-pair>div .event-english{grid-row:3!important;display:block!important;min-height:0!important;white-space:nowrap!important;font:clamp(6px,1.85vw,9px)/1.2 'Courier New',monospace!important;letter-spacing:0!important;text-align:center!important;margin:0!important;align-self:center!important;justify-self:center!important}
+.card .footerlogo{width:45px!important;height:auto!important;display:block!important;margin:0 auto!important}.card .again{font-size:7px!important;margin:13px auto 0!important}
+</style></body>
 </html>
